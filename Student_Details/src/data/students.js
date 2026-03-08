@@ -1,0 +1,6 @@
+const studentsData = [
+  { id: 1, name: "John Doe", email: "john@gmail.com", age: 21 },
+  { id: 2, name: "Sara Smith", email: "sara@gmail.com", age: 22 }
+];
+
+export default studentsData;
