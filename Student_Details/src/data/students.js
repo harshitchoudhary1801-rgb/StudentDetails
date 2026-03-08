@@ -1,6 +1,6 @@
 const studentsData = [
-  { id: 1, name: "Harshit Choudahary", email: "harshit@gmail.com", age: 21 },
-  { id: 2, name: "Rana Singh", email: "rana@gmail.com", age: 22 }
+  { id: 1, name: "John Doe", email: "john@gmail.com", age: 21 },
+  { id: 2, name: "Sara Smith", email: "sara@gmail.com", age: 22 }
 ];
 
 export default studentsData;
